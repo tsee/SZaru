@@ -64,5 +64,6 @@ jobs:
         if: runner.os == 'Linux'
         working-directory: perl
         run: |
+          perl Build manifest
           perl Build distcheck
           perl Build disttest
